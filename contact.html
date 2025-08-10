@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interior Design</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #ffffff, #f4f4f4);
+    }
+
+   header {
+  background-color: #253847;
+  padding: 1rem 2rem;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  flex: 1;
+}
+
+.navbar {
+  flex: 2;
+}
+
+.nav-link {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.nav-link a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link a:hover {
+  color: #ccc;
+}
+
+
+    .signup {
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+      background-color: white;
+    }
+
+    .formgroup-wrapper {
+      background-color: #777;
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    .formgroup {
+      margin-bottom: 15px;
+    }
+
+    .formgroup input {
+      width: 100%;
+      padding: 8px 5px;
+      border: none;
+      border-bottom: 2px solid white;
+      background: transparent;
+      color: white;
+      font-weight: bold;
+    }
+
+    .formgroup input::placeholder {
+      color: white;
+    }
+
+    button.login,
+    button.sign {
+      margin-top: 20px;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      color: white;
+      transition: all 0.2s ease-in-out;
+    }
+
+    button.login {
+      background-color: orange;
+      margin-right: 10px;
+    }
+
+    button.sign {
+      background-color: green;
+    }
+
+    button.login:hover {
+      background-color: darkorange;
+      transform: scale(1.05);
+    }
+
+    button.sign:hover {
+      background-color: darkgreen;
+      transform: scale(1.05);
+    }
+
+    .team-section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+      background-color: white;
+    }
+
+    .team-section h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .team-section p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .team-members {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-between;
+    }
+
+    .team-member {
+      flex: 1 1 22%;
+      min-width: 200px;
+      background-color: #777;
+      color: white;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .team-member:hover {
+      background-color: #666;
+      transform: translateY(-5px);
+    }
+
+    .team-member h3 {
+      margin-top: 0;
+      font-weight: bold;
+      color: white;
+    }
+
+    .team-member i {
+      margin-right: 8px;
+    }
+
+    hr.section-divider {
+      margin: 60px auto 30px auto;
+      width: 60%;
+      border: 1px solid #ccc;
+    }
+
+    @media screen and (max-width: 800px) {
+      .team-member {
+        flex: 1 1 45%;
+      }
+    }
+
+    @media screen and (max-width: 500px) {
+      .team-member {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a href="#" class="logo"><span>Interior</span> Design</a>
+    <nav class="navbar">
+      <ul class="nav-link">
+        <li><a class="list-items" href="index.html">Home</a></li>
+        <li><a class="list-items" href="gallery.html">Gallery</a></li>
+        <li><a class="list-items" href="about.html">About</a></li>
+        <li><a class="list-items" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <form action="" class="signup">
+    <div class="formgroup-wrapper">
+      <div class="formgroup">
+        <input type="text" name="name" id="username" placeholder="User Name" autocomplete="off" />
+      </div>
+      <div class="formgroup">
+        <input type="email" name="email" id="email" placeholder="E-Mail" autocomplete="off" />
+      </div>
+      <div class="formgroup">
+        <input type="password" name="password" id="password" placeholder="Password" autocomplete="off" />
+      </div>
+      <div class="formgroup">
+        <input type="password" name="ConfirmPassword" id="ConfirmPassword" placeholder="ConfirmPassword" autocomplete="off" />
+      </div>
+    </div>
+
+    <button class="login">Log In</button>
+    <button class="sign">Sign Up</button>
+  </form>
+
+  <hr class="section-divider" />
+
+  <div class="team-section">
+    <h2>Our Team Members</h2>
+    <p>Meet our talented team of interior design professionals dedicated to creating beautiful spaces.</p>
+
+    <div class="team-members">
+      <div class="team-member">
+        <h3><i class="fas fa-user-tie"></i> Roshan Kumar</h3>
+        <p><i class="fas fa-briefcase"></i> Lead Designer</p>
+        <p><i class="fas fa-clock"></i> 10+ years experience</p>
+        <p><i class="fas fa-paint-brush"></i> Specialty: Modern Design</p>
+        <p><i class="fas fa-phone-alt"></i> 983567434</p>
+      </div>
+
+      <div class="team-member">
+        <h3><i class="fas fa-user-tie"></i> Saugat</h3>
+        <p><i class="fas fa-briefcase"></i> Senior Designer</p>
+        <p><i class="fas fa-clock"></i> 8 years experience</p>
+        <p><i class="fas fa-paint-brush"></i> Specialty: Traditional Design</p>
+        <p><i class="fas fa-phone-alt"></i> 9807097069</p>
+      </div>
+
+      <div class="team-member">
+        <h3><i class="fas fa-user-tie"></i> Umesh Khadka</h3>
+        <p><i class="fas fa-briefcase"></i> Project Manager</p>
+        <p><i class="fas fa-clock"></i> 5 years experience</p>
+        <p><i class="fas fa-handshake"></i> Specialty: Client Relations</p>
+        <p><i class="fas fa-phone-alt"></i> 9814342536</p>
+      </div>
+
+      <div class="team-member">
+        <h3><i class="fas fa-user-tie"></i> Dipak Shah</h3>
+        <p><i class="fas fa-briefcase"></i> Junior Designer</p>
+        <p><i class="fas fa-clock"></i> 3 years experience</p>
+        <p><i class="fas fa-ruler-combined"></i> Specialty: Space Planning</p>
+        <p><i class="fas fa-phone-alt"></i> 9812304563</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
